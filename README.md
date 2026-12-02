@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/plvs-default-714.png" alt="PLVS Default monitoring a 7.1.4 mix, with Level Meter above Spatial Scope" width="100%"/>
+  <img src="https://raw.githubusercontent.com/SounDoer/PLVS-Website/main/website/assets/landing-hero.webp" alt="PLVS Default monitoring a 7.1.4 mix, with Level Meter above Spatial Scope" width="100%"/>
 </p>
 
 ## PLVS
